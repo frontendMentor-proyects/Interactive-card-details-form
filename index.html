@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <title>Frontend Mentor | Interactive card details form</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/mobile.css">
+  <link rel="stylesheet" href="css/desktop.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <section class="visual good-visual">
+      <div class="card-back good-visual">
+        <p class="back-decoration">000</p>
+      </div>
+
+      <div class="card-front good-visual">
+        <div class="front-decoration">
+          <div class="white-circle"></div>
+          <div class="small-circle"></div>
+        </div>
+        <div class="front-info">
+          <p>0000 0000 0000 0000</p>
+          <div class="info-name">
+            <p>Jane Appleseed</p>
+            <p> 00/00</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="form">
+      <form id="form" novalidate>
+        <div class="input">
+          <label for="full-name">Cardholder Name</label>
+          <input type="text" name="full-name" id="full-name" placeholder="e.g. Jane Appleseed">
+        </div>
+        <div class="input">
+          <label for="card-num">Card Number</label>
+          <input type="text" inputmode="numeric" name="card-num" id="card-num" placeholder="e.g. 1234 5678 9123 0000">
+        </div>
+        <div class="input dates">
+          <div class="date">
+            <label for="month">Exp. Date (MM/YY)</label>
+            <div>
+              <input id="month" inputmode="numeric" type="text" placeholder="MM">
+              <input id="year" type="text" inputmode="numeric" placeholder="YY">
+            </div>
+          </div>
+          <div class="date">
+            <label for="cvc">CVC</label>
+            <div>
+              <input id="cvc" type="text" inputmode="numeric" placeholder="e.g. 123">
+            </div>
+          </div>
+        </div>
+        <button class="btn-submit" type="submit">Confirm</button>
+      </form>
+      
+      <div class="send-message">
+        <img src="./images/icon-complete.svg" alt="log" class="card-logo">
+        <h2>Thank you!</h2>
+        <p>We've added your card details</p>
+        <button class="btn-submit">Continue</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

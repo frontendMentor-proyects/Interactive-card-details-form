@@ -1,0 +1,208 @@
+.container{
+    min-height: 100vh;
+    width:100%;
+}
+
+.visual{
+    width: 100%;
+    background-image: url(../images/bg-main-mobile.png);
+    position: relative;
+    min-height: 240px;
+    margin-bottom: 5rem;
+    color: var(--white);
+}
+
+.card-back, .card-front{
+    width: min(280px, 90%);
+    aspect-ratio: 1.586/1;
+    border-radius: 1rem;
+}
+
+.card-back{
+    position: absolute;
+    top: 2.5rem;
+    right: 1.5rem;
+    background-image: url(../images/bg-card-back.png);
+    z-index: 1;
+}
+
+.back-decoration{
+    position: absolute;
+    color: var(--white);
+    right: 2rem;
+    top: 7.5rem;
+}
+
+.card-front{
+   position: absolute;
+   bottom: -5rem;
+   left: 1.5rem;
+    background-image: url(../images/bg-card-front.png);
+     z-index: 2;
+}
+
+.front-decoration{
+    position: absolute;
+    top: 1.5rem;
+    left: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.front-info{
+    position: absolute;
+    bottom: 1rem;
+    left: 1.5rem;
+    right: 1.5rem;
+}
+
+.front-info p{
+    font-size: 1.5rem;
+    letter-spacing: 0.2rem;
+    margin-bottom: 1.2rem;
+}
+
+.front-info .info-name{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+}
+
+.white-circle{
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    background-color: var(--white);
+}
+
+.small-circle{
+    width: 1.4rem;
+    height: 1.4rem;
+    border-radius: 50%;
+    border: 1px solid var(--white);
+}
+
+.good-visual{
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/*formulario*/
+
+.form{
+    padding: 3rem 2rem 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form form{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    text-transform: uppercase;
+}
+
+.input{
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+}
+
+.input label{
+    font-size: 1.5rem;
+    color: var(--purple-950);
+    font-weight: 400;
+}
+
+.input input{
+    width: 100%;
+    padding: 1rem;
+    border: 1px solid var(--gray-400);
+    border-radius: 1rem;
+    outline: none;
+}
+.input input::placeholder{
+    color: var(--gray-400);
+}
+
+.input input:focus{
+    border: 1px solid var(--purple-950);
+}
+
+.input.dates{
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+}
+
+.date{
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+}
+
+.date div{
+    display: flex;
+    gap: 1rem;
+}
+
+
+.btn-submit{
+    padding: 1rem;
+    border-radius: 1rem;
+    border: none;
+    color: var(--white);
+    font-weight: bold;
+    background-color: var(--purple-950);
+    margin-top: 3rem;
+    cursor: pointer;
+    transition: opacity .3s ease-in-out;
+}
+
+.btn-submit:hover{
+    opacity: 0.9;
+}
+
+/*sending form*/
+.send-message{
+    width: 100%;
+    max-width: 500px;
+    display: none;
+    text-align: center;
+}
+
+.send-message img{
+    margin-bottom: 1.5rem;
+}
+
+.send-message h2{
+    letter-spacing: .5rem;
+    text-transform: uppercase;
+    color: var(--purple-950);
+    font-weight: 300;
+    margin-bottom: 2rem;
+}
+
+.send-message p{
+    color: var(--gray-400);
+    margin-bottom: 3rem;
+}
+
+.send-message button{
+    width: 100%;
+}
+
+/*error*/
+.error{
+    font-size: 1.2rem;
+    color: rgb(230, 16, 16);
+}
+
+.is-invalid input{
+    border: 1px solid red;
+}

@@ -1,0 +1,55 @@
+@media screen and (min-width: 1000px) {
+  .container{
+    display: flex;
+    min-height: 100vh;
+  }
+
+  .visual{
+    height: 100vh;
+    background-image: url(../images/bg-main-desktop.png);
+    width: 30%;
+    margin-bottom: 0;
+  }
+
+  .form{
+    width: 70%;
+     padding: 0;
+  }
+
+  .form form{
+    max-width: 500px;
+    width: 100%;
+  }
+
+  /*tarjetas*/
+
+  .card-back, .card-front{
+    width: 350px;
+  }
+
+  .card-back{
+    top: 55%;
+    left: 60%;
+    z-index: 1;
+  }
+
+.back-decoration{
+    top: 9.5rem;
+}
+
+  .card-front{
+    top: 22%;
+    left: 40%;
+    bottom: inherit;
+  }
+
+  .white-circle{
+    width: 3rem;
+    height: 3rem;
+  }
+
+  .small-circle{
+    width: 2rem;
+    height: 2rem;
+  }
+}
